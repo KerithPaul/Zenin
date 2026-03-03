@@ -1,0 +1,17 @@
+# core
+fastapi
+slowapi
+uvicorn
+sqlalchemy
+pydantic-settings
+pydantic[email]
+
+# security
+# passlib[bcrypt]
+passlib[argon2]
+python-jose[cryptography]
+python-multipart
+
+# database
+aiosqlite
+pymysql
